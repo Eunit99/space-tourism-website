@@ -32,7 +32,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [https://github.com/eunit99/space-tourism-website](https://github.com/eunit99/space-tourism-website)
-- Live Site URL: [https://eunit99.github.io/space-tourism](https://eunit99.github.io/space-tourism)
+- Live Site URL: [https://space-tourism-website-alpha-ten.vercel.app/](https://space-tourism-website-alpha-ten.vercel.app/)
 
 ## Author
 
